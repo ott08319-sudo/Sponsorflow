@@ -1,0 +1,12 @@
+aiogram>=3.7,<4
+SQLAlchemy>=2.0
+aiosqlite
+asyncpg
+python-dotenv
+httpx
+yt-dlp
+playwright
+qrcode[pil]
+Pillow
+gTTS
+deep-translator
